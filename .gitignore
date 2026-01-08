@@ -1,0 +1,22 @@
+# Sistema de Gestión de Gastos Mensuales
+
+# Archivos de datos generados automáticamente
+gastos_mensuales.txt
+
+# Archivos del sistema
+.DS_Store
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Archivos temporales
+*.tmp
+*.log
